@@ -2,7 +2,7 @@
 
 ## Scaling
 
-### This exporter has a default scale of 0.01 to shrink the model for multiple engines. You can change it in the export settings.
+This exporter has a default scale of 0.01 to shrink the model for multiple engines. You can change it in the export settings.
 
 
 ***
