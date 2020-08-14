@@ -4,7 +4,7 @@
 
 This exporter has a default scale of 0.01 to shrink the model for multiple engines. You can change it in the export settings.
 
-***
+
 
 ## Exporting actions
 
@@ -30,4 +30,4 @@ To avoid this confusing interaction it is advised that you rename those duplicat
 
 You could also **open a new document** or do **Files > Clean up > Purge all** to remove unused material duplicates to avoid it all together.
 
-***
+
