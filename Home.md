@@ -1,4 +1,4 @@
-# Various Details of Interaction
+# Various details of interaction
 
 ## Scaling
 
