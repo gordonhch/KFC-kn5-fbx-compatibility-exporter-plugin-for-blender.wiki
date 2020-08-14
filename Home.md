@@ -1,4 +1,5 @@
-Here explains the various details of interaction.
+Here explains the various details of how the plugin works.
+
 
 ## Scaling
 
