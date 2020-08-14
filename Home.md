@@ -28,6 +28,6 @@ But due to a known bug it will use the **name** Ma.004 instead of Ma as the mate
 
 To avoid this confusing interaction it is advised that you rename those duplicated materials if you wish to preserve multiple copies.
 
-You could also **open a new document**, or do **Files > Clean up > Purge all a few times** to remove unused material duplicates to avoid it all together.
+You could also **open a new document**, or do **Files > Clean up > Purge all (a few times)** to remove unused material duplicates to avoid it all together.
 
 
